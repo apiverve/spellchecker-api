@@ -1,6 +1,6 @@
 name: apiverve_spellchecker
 description: "Spell Checker flags misspelled words in submitted English text and generates correction suggestions. It counts total spelling errors, lists possible replacements for each mistaken word, and can return the text with the top suggestions applied, plus on paid plans the character offsets of every misspelling."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/spellchecker?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/spellchecker-api/tree/main/dart
 
